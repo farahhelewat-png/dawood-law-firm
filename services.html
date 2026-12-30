@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مكتب المحامي داود زكريا ابراهيم داوود | الرئيسية</title>
+  <!--لربط ملف التنسيق الخارجي-->
+ <link rel="stylesheet" href="css/style.css" />
+
+</head>
+ <body>
+
+
+  <!-- المهمة 1: شريط تنقل ثابت باستخدام Flexbox -->
+   <header class="navbar">
+    <a class="logo" href="index.html">مكتب المحامي داود داوود</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="القائمة">☰</button>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+   
+   <a class="nav-link" href="index.html">الرئيسية</a>
+      <a class="nav-link" href="about.html">عن المحامي</a>
+      <a class="nav-link active" href="services.html">خدماتنا</a>
+      <a class="nav-link" href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main class="page-main">
+ <div class="section-header">
+      <h1>خدماتنا القانونية</h1>
+    <p>اختر الفئة لتصفية الخدمات القانونية التي يقدمها المكتب للأفراد والأسر وأصحاب المشاريع والشركات.</p>
+ </div>
+ <div class="filter-tabs" role="group" aria-label="فلترة الخدمات">
+    <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">الكل</button>
+    <button class="filter-btn" type="button" data-filter="commercial" aria-pressed="false">تجاري وشركات</button>
+    <button class="filter-btn" type="button" data-filter="civil" aria-pressed="false">مدني وتعويضات  </button>
+    <button class="filter-btn" type="button" data-filter="personal" aria-pressed="false">أحوال شخصية </button>
+</div>
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>أبرز مجالات عمل المكتب </h2>
+          <p>نقدم حلولاً قانونية متكاملة تجمع بين الخبرة العملية والالتزام التام بالسرية المهنية.</p>
+      </div>
+      <section class="grid">
+        <article class="card" data-category="commercial">
+          <h3>تأسيس الشركات والجمعيات</h3>
+ <p>
+          تسجيل الشركات المساهمة الخاصة والعامة والجمعيات الخيرية، إعداد الأنظمة الداخلية،
+          وتقديم المشورة الإدارية والتنظيمية بما يتوافق مع التشريعات الفلسطينية.
+        </p>
+                </article>
+                <span class="card-badge">تجاري وشركات</span>
+        <div class="card-overlay">
+          <p>تحتاج استشارة في تأسيس مشروعك؟</p>
+        <a href="contact.html" class="btn btn-primary">اطلب استشارة</a>
+
+     </article>      
+        <article class="card" data-category="commercial">
+        <h3>صياغة العقود ومراجعتها</h3>
+ <p>
+          إعداد ومراجعة عقود البيع والشراء، الإيجار، التوريد، العمل، والاتفاقيات التجارية
+          لحماية حقوق الأطراف وتقليل مخاطر النزاعات المستقبلية.
+        </p>
+        <span class="card-badge">تجاري وشركات</span>
+        <div class="card-overlay">
+            <p>راجع عقدك قبل التوقيع</p>
+             <a href="contact.html" class="btn btn-primary">اطلب استشارة</a>
+        </div>
+             </article>  
+             <article class="card" data-category="civil">
+        <h3>القضايا المدنية وتحصيل الديون</h3>
+<p>
+          متابعة المنازعات المالية والتجارية، قضايا الإخلاء والعقارات، وتنفيذ السندات المالية
+          وتحصيل الديون بالطرق القانونية الرسمية.
+        </p>
+        <span class="card-badge">مدني وتعويضات</span>
+        <div class="card-overlay">
+          <p>نساعدك في متابعة مطالباتك المالية</p>
+             <a href="contact.html" class="btn btn-primary">اطلب استشارة</a>
+        </div>
+             </article>    
+              <article class="card" data-category="personal">
+        <h3>الأحوال الشخصية ودعاوى التفريق</h3>
+<p>
+          تقديم المشورة والتمثيل القانوني أمام المحاكم الشرعية في قضايا النفقة، الحضانة،
+          التفريق، وإثبات الحقوق الأسرية بسرية تامة.
+        </p>
+        <span class="card-badge">أحوال شخصية</span>
+        <div class="card-overlay">
+          <p>احجز جلسة استشارة قانونية</p>
+             <a href="contact.html" class="btn btn-primary">اطلب استشارة</a>
+        </div>
+             </article>               
+    </section>
+     </main> 
+
+<footer  class="footer">
+    <div class="footer-grid">
+        <h3>مكتب المحامي داود زكريا إبراهيم داوود</h3>
+        <P>محاماة واستشارات قانونية - المغازي، المحافظة الوسطى</P>
+        </div>
+        <div>
+         <h3>روابط سريعة</h3>
+  <p>
+   <a href="index.html">الرئيسية</a> |
+          <a href="about.html">عن المحامي</a> |
+          <a href="services.html">خدماتنا</a> |
+          <a href="contact.html">تواصل معنا</a>
+        </p>
+        </div>
+    <h3>بيانات التواصل</h3>
+   <p>هاتف: 0598375455</p>
+        <p>البريد: dawood2016066@gmail.com</p>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة © 2026 مكتب المحامي داود زكريا إبراهيم داوود</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
