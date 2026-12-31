@@ -12,16 +12,17 @@
 
 
   <!-- المهمة 1: شريط تنقل ثابت باستخدام Flexbox -->
-   <header class="navbar">
-    <a href="#hero" class="logo">مكتب المحامي داود داوود</a>
-    <nav class="nav-links" aria-label="التنقل الرئيسي">
-   
-        <a href="#hero"> الرئيسية</a>
-    <a  href="#features"> عن المحامي</a>
-    <a  href="#testimonials"> خدماتنا </a>
-    <a  href="#contact"> تواصل معنا</a>
-    </nav>
-    </header>
+  <header class="navbar">
+  <a class="logo" href="index.html">مكتب المحامي داود داوود</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-label="القائمة">☰</button>
+  <nav class="nav-links" aria-label="التنقل الرئيسي">
+    <a class="nav-link active" href="index.html">الرئيسية</a>
+    <a class="nav-link" href="about.html">عن المحامي</a>
+    <a class="nav-link" href="services.html">خدماتنا</a>
+    <a class="nav-link" href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
   <main>
   <!-- المهمة 2: القسم الرئيسي (Hero) -->
 <section id="hero"  class="hero">
@@ -34,8 +35,8 @@
 
         </p>
          <div class="hero-actions">
-<a href="#features" class="btn btn-primary"> احجز استشارة الآن </a>
-<a href="#contact" class="btn btn-secondary">تصفح خدماتنا القانونية</a>
+<a href="contact.html" class="btn btn-primary"> احجز استشارة الآن </a>
+<a href="services.html" class="btn btn-outline">تصفح خدماتنا القانونية</a>
 </div> </div>
 </section>
   <!-- المهمة 3: قسم المميزات (شبكة من 3 أعمدة) -->
@@ -46,16 +47,15 @@
       </div>
       <div class="features-grid">
         <article class="feature-card">
-          <span class="feature-badge" aria-hidden="true">⚡</span>
           <h3>تأسيس الشركات والعقود التجارية</h3>
  <p>
               إعداد ومراجعة عقود التأسيس والشراكة والاتفاقيات التجارية وتقديم المشورة القانونية
               للمشاريع والشركات والجمعيات لضمان سلامة إجراءاتها.
             </p>
-                </article>
                 <span class="card-badge">تجاري وشركات</span>
+             </article>
+         
         <article class="feature-card">
-          <span class="feature-badge" aria-hidden="true">🛡️</span>
             <h3>القضايا المدنية والتعويضات</h3>
   <p>
               متابعة قضايا تحصيل الديون، المنازعات العقارية، وتعويضات حوادث الطرق وإصابات العمل
@@ -65,7 +65,6 @@
 
      </article>      
         <article class="feature-card">
-          <span class="feature-badge" aria-hidden="true">🚀</span>
             <h3>الأحوال الشخصية والاستشارات القانونية</h3>
 <p>
               تمثيل قانوني في دعاوى الأحوال الشخصية والتفريق، مع تقديم استشارات قانونية مكتوبة
@@ -83,25 +82,27 @@
     
 
     <!-- المهمة 5: التذييل (شبكة من 3 أعمدة) -->
-<footer  class="footer">
-    <div class="footer-grid">
-        <h3>مكتب المحامي داود زكريا إبراهيم داوود</h3>
-        <P>محاماة واستشارات قانونية - المغازي، المحافظة الوسطى</P>
-        </div>
-        <div>
-         <h3>روابط سريعة</h3>
-  <p>
-   <a href="index.html">الرئيسية</a> |
-          <a href="about.html">عن المحامي</a> |
-          <a href="services.html">خدماتنا</a> |
-          <a href="contact.html">تواصل معنا</a>
-        </p>
-        </div>
-    <h3>بيانات التواصل</h3>
-   <p>هاتف: 0598375455</p>
-        <p>البريد: dawood2016066@gmail.com</p>
-      </div>
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>مكتب المحامي داود زكريا إبراهيم داوود</h3>
+      <p>محاماة واستشارات قانونية — المغازي، المحافظة الوسطى.</p>
     </div>
+    <div>
+      <h3>روابط سريعة</h3>
+      <p>
+        <a href="index.html">الرئيسية</a> |
+        <a href="about.html">عن المحامي</a> |
+        <a href="services.html">خدماتنا</a> |
+        <a href="contact.html">تواصل معنا</a>
+      </p>
+    </div>
+    <div>
+      <h3>بيانات التواصل</h3>
+      <p>هاتف: 0598375455</p>
+      <p>البريد: dawood2016066@gmail.com</p>
+    </div>
+   </div>
 
   <div class="footer-bottom">
       <p>جميع الحقوق محفوظة © 2026 مكتب المحامي داود زكريا إبراهيم داوود</p>

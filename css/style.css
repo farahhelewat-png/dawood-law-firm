@@ -322,6 +322,10 @@ transition: transform 0.3s ease, box-shadow 0.3s ease;
   background-color: var(--navy);
   color: #ffffff;
 }
+.card[hidden],
+.card.is-hidden {
+  display: none;
+}
 /* نموذج التواصل */
 .contact-box {
   max-width: 720px;
